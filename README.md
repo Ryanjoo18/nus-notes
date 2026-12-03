@@ -10,7 +10,7 @@ You can explore the course notes by navigating to the respective folder or file 
 
 ### Mathematics
 
-- MA1100T Basic Discrete Mathematics (T) (see STUM)
+- MA1100T Basic Discrete Mathematics (T)
 - MA2001 Linear Algebra I
 - MA2002 Calculus
 - MA2101S Linear Algebra II
